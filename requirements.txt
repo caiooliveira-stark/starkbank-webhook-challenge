@@ -1,0 +1,2 @@
+starkbank==2.38.0
+flask==3.1.3
